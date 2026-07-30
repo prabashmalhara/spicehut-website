@@ -1,0 +1,89 @@
+.menu-section {
+  width: 100%;
+  max-width: 600px;
+  margin: 2rem 0;
+  padding: 2rem;
+  background-color: var(--surface-color);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(224, 170, 62, 0.2); /* Subtle golden border */
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--accent-color);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: serif; /* Gives that elegant vintage feel from the menu */
+}
+
+.menu-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.2rem;
+}
+
+.item-name {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.item-line {
+  flex-grow: 1;
+  border-bottom: 1px dashed var(--text-secondary);
+  margin: 0 1rem;
+  opacity: 0.3;
+}
+
+.item-price {
+  color: var(--accent-color);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.delivery-info {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: rgba(224, 170, 62, 0.05);
+  border-radius: 8px;
+  text-align: center;
+  border: 1px dashed var(--accent-color);
+}
+
+.delivery-info h3 {
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.delivery-info p {
+  color: var(--text-primary);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.contact-info {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+}
+
+.address {
+  font-size: 0.9rem !important;
+  color: var(--text-secondary) !important;
+  margin-top: 0.5rem;
+}

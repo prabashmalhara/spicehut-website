@@ -4,8 +4,8 @@
   --surface-color: #1e1e1e;
   --text-primary: #ffffff;
   --text-secondary: #b3b3b3;
-  --accent-color: #ff9800; /* Warm Amber/Orange for the food vibe */
-  --accent-hover: #e68a00;
+  --accent-color: #e0aa3e; /* Golden tone matching the menu */
+  --accent-hover: #c48f2b;
   
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.5;
