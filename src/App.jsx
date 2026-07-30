@@ -1,5 +1,5 @@
 import React from 'react'
-import logo from './assets/logo.jpg'
+import logo from './assets/logo.JPG'
 import Menu from './Menu'
 import './App.css'
 
